@@ -1,0 +1,13 @@
+{
+  "name": "career-autopilot-student-export",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node export.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "firebase-admin": "^13",
+    "mongodb": "^6.22.0"
+  }
+}
