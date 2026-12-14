@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+dist/
+browser_session/*
+!worker/browser_session/.gitkeep
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/

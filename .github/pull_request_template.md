@@ -1,0 +1,3 @@
+- [ ] Changes stay within the assigned module or have core owner review.
+- [ ] Tree verification, lint, build and smoke tests pass.
+- [ ] No credentials, environment files or browser profiles are included.

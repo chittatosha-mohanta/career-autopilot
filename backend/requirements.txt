@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+psycopg2-binary
+pydantic>=2
+pydantic-settings
+apscheduler<4
+pytest
+httpx
+ruff

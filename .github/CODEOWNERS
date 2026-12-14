@@ -1,0 +1,23 @@
+/backend/app/main.py @chittatosha-mohanta
+/backend/app/models.py @chittatosha-mohanta
+/backend/app/database.py @chittatosha-mohanta
+/.github/workflows/ @chittatosha-mohanta
+/scripts/ @chittatosha-mohanta
+/.github/CODEOWNERS @chittatosha-mohanta
+
+# /frontend/src/modules/00_billing_quota/ @module-owner
+# /backend/app/services/s0_quota_gatekeeper.py @module-owner
+# /frontend/src/modules/01_profile_vault/ @module-owner
+# /backend/app/services/s1_profile_parser.py @module-owner
+# /frontend/src/modules/02_resume_tailor/ @module-owner
+# /backend/app/services/s2_resume_generator.py @module-owner
+# /frontend/src/modules/03_job_radar/ @module-owner
+# /backend/app/services/s3_match_scorer.py @module-owner
+# /frontend/src/modules/04_auto_apply/ @module-owner
+# /backend/app/services/s4_daily_scheduler.py @module-owner
+# /frontend/src/modules/06_recruiter_outreach/ @module-owner
+# /backend/app/services/s6_outreach_finder.py @module-owner
+# /frontend/src/modules/07_tracker_analytics/ @module-owner
+# /backend/app/services/s7_analytics_engine.py @module-owner
+# /frontend/src/modules/08_interview_prep/ @module-owner
+# /backend/app/services/s8_interview_briefer.py @module-owner
