@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /studentProfiles/{uid} {
+      function ownsProfile() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      function text(field, limit) {
+        return request.resource.data[field] is string && request.resource.data[field].size() <= limit;
+      }
+      function validProfile() {
+        let p = request.resource.data;
+        return p.keys().hasOnly(['name','headline','location','phone','institution','degree',
+          'graduation','skills','about','experience','projects','photo','education'])
+          && (!('education' in p) || p.education is list)
+          && text('name',120) && p.name.size() > 0
+          && text('headline',160) && text('location',160) && text('phone',40)
+          && text('institution',200) && text('degree',200)
+          && text('graduation',4) && p.graduation.matches('^([0-9]{4})?$')
+          && text('skills',1500) && text('about',3000)
+          && (p.experience is list || text('experience',4000))
+          && (p.projects is list || text('projects',4000))
+          && text('photo',240000) && (p.photo == '' || p.photo.matches('^data:image/jpeg;base64,[A-Za-z0-9+/=]+$'));
+      }
+      allow get: if ownsProfile();
+      allow create, update: if ownsProfile() && validProfile();
+    }
+  }
+}

@@ -8,3 +8,4 @@ apscheduler<4
 pytest
 httpx
 ruff
+Pillow>=10.3
